@@ -184,7 +184,7 @@ export default async function InvitePage() {
                 <p className="shloka reveal" style={{ margin: '24px auto 6px' }}>along with</p>
 
                 <div className="reveal" style={familyName}>
-                    Shiv Niteshbhai Patel
+                    Shiv &amp; Tharani
                 </div>
 
                 <p className="shloka-en reveal" style={{ fontStyle: 'italic', margin: '30px auto 34px' }}>
